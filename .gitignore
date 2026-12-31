@@ -216,3 +216,6 @@ __marimo__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Built programs
+*.exe
